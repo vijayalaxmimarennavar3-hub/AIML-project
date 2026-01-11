@@ -1,0 +1,6 @@
+# Ignore virtual environment and large files
+venv/
+__pycache__/
+*.pyd
+*.pyc
+*.pyo

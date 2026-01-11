@@ -1,0 +1,9 @@
+@echo off
+echo Starting AI Acne Detection System...
+echo.
+echo Installing required packages...
+pip install Flask flask-cors opencv-python pandas numpy tensorflow pillow werkzeug
+echo.
+echo Running the application...
+python src/backend/app.py
+pause
